@@ -15,6 +15,6 @@ Personal course notes from my B.Sc. Computer Engineering studies at Erciyes Univ
 | `pc grafik.pdf` | Computer Graphics |
 | `yazlm gvenlii.pdf` | Software Security |
 | `yazlm mh.pdf` | Software Engineering |
-| `file.pdf` | (see contents) |
+| `file.pdf` | File Organization Techniques |
 
 © 2026 Muhammed Said Berke Darığa — All rights reserved.
